@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --background: #FFFFFF;
+    --foreground: #1D3557;
+    
+    --vibrant-tomato: #E63946;
+    --vibrant-yellow: #FFB703;
+    --charcoal: #1D3557;
+    --white-pure: #FFFFFF;
+    --white-off: #F8F9FA;
+  }
+}
+
+@theme {
+  --color-primary: var(--vibrant-tomato);
+  --color-secondary: var(--vibrant-yellow);
+  --color-accent: var(--vibrant-yellow);
+  --color-neutral: var(--charcoal);
+  --color-charcoal: var(--charcoal);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+body {
+  background-color: var(--white-off);
+  color: var(--charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-outfit {
+  font-family: var(--font-outfit);
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-xl font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-charcoal px-6 py-3 rounded-xl font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-secondary/20;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow;
+}
